@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-11T23:35:00Z",
+  "_captured_run_id": "r_019eb90a342d7ab2b717ee070a7cb41a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 50 rows from sashelp.heart.",
+    "NOTE: Wrote heart_2 (50 rows, 17 columns).",
+    "NOTE: PROC CONTENTS: OUT=_content created with 17 variables",
+    "NOTE: PROC CONTENTS completed: 50 observations, 17 variables",
+    "NOTE: Wrote comparision (19 rows, 22 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

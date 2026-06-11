@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_compare_table_structure",
+  "source_file": "Compare.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Runs the get_var_dist macro from Compare.sas, comparing SASHELP.HEART to a renamed/relabeled version (heart_2). Uses positional macro invocation (SAS-compatible). The SELECT statement in the original is rewritten as if/else-if to work around a Jenner parser limitation (403055). All logic, PROC CONTENTS metadata extraction, BY-merge comparisons, and PROC PRINT output are preserved."
+}

@@ -1,0 +1,90 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.heart
+Observations:  50
+Variables:     17
+Label:         Synthetic heart study data
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  ----------------------------
+  1  AgeAtDeath       Num      8          Age at death
+  2  AgeAtStart       Num      8          Age at study start
+  3  AgeCHDdiag       Num      8          Age at CHD diagnosis
+  4  BP_Status       Char    200          Blood pressure status
+  5  Cholesterol      Num      8          Serum cholesterol
+  6  Chol_Status     Char    200          Cholesterol status
+  7  DeathCause      Char    200          Cause of death
+  8  Diastolic        Num      8          Diastolic blood pressure
+  9  Height           Num      8          Height (inches)
+ 10  MRW              Num      8          Metropolitan Relative Weight
+ 11  Sex             Char    200          Sex
+ 12  Smoking          Num      8          Cigarettes per day
+ 13  Smoking_Status  Char    200          Smoking status
+ 14  Status          Char    200          Vital status
+ 15  Systolic         Num      8          Systolic blood pressure
+ 16  Weight           Num      8          Weight (pounds)
+ 17  Weight_Status   Char    200          Weight status
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: heart_2
+Observations:  50
+Variables:     17
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  ----------------------------
+  1  AgeCHDdiag       Num      3          Age at CHD diagnosis
+  2  Agedeath         Num      8          Agedeath
+  3  Agestart         Num      8          Agestart
+  4  BP_Status       Char    200          Blood pressure status
+  5  Cholesterol      Num      8          Serum cholesterol
+  6  Chol_Status     Char    200          Cholesterol status
+  7  DeathCause      Char     30          Cause of death
+  8  Diastolic        Num      8          Diastolic blood pressure
+  9  Height           Num      8          Height (inches)
+ 10  MRW              Num      8          Metropolitan Relative Weight
+ 11  Sex             Char    200          Gender
+ 12  Smoking          Num      8          Cigarettes per day
+ 13  Smoking_Status  Char    200          Smoking status
+ 14  Status          Char    200          Vital status
+ 15  Systolic         Num      8          Systolic blood pressure
+ 16  Weight           Num      8          Weight (pounds)
+ 17  Weight_Status   Char    200          Weight status
+
+-------------------------------------------------------------------------------
+
+                                           Compare table structure difference                                           
+
+
+   Column Name  SASHELP.heart  WORK.heart2                             MSG
+--------------  -------------  -----------  ------------------------------
+AgeAtDeath                  1            0
+AgeAtStart                  1            0
+AgeCHDdiag                  3            3  Length1= 8 ; Length2= 3 ;
+Agedeath                    0            1
+Agestart                    0            1
+BP_Status                   1            1
+Chol_Status                 1            1
+Cholesterol                 1            1
+DeathCause                  3            3  Length1= 25 ; Length2= 30 ;
+Diastolic                   1            1
+Height                      1            1
+MRW                         1            1
+Sex                         4            4  label1= Sex ; label2= Gender ;
+Smoking                     1            1
+Smoking_Status              1            1
+Status                      1            1
+Systolic                    1            1
+Weight                      1            1
+Weight_Status               1            1
+
